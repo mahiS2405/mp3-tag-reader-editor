@@ -1,0 +1,19 @@
+# Compiled binaries and object files
+a.out
+mp3_tag_reader
+test_mp3_tagger
+*.o
+*.out
+*.exe
+*.obj
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db

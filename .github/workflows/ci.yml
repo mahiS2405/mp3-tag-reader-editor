@@ -1,0 +1,24 @@
+name: C Build & Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build project
+        run: make
+
+      - name: Run unit and CLI integration tests
+        run: make test
+
+      - name: Clean build artifacts
+        run: make clean
